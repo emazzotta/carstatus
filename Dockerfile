@@ -1,4 +1,4 @@
-FROM python:3.15.2-alpine3.24 AS builder
+FROM python:3.15.3-alpine3.24 AS builder
 
 COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /usr/local/bin/uv
 
@@ -11,7 +11,7 @@ ENV UV_PYTHON_DOWNLOADS=never \
 COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-install-project
 
-FROM python:3.15.2-alpine3.24
+FROM python:3.15.3-alpine3.24
 
 LABEL maintainer="hello@mazzotta.me"
 
