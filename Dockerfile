@@ -1,6 +1,6 @@
 FROM python:3.15.3-alpine3.24 AS builder
 
-COPY --from=ghcr.io/astral-sh/uv:0.13.14 /uv /usr/local/bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.13.15 /uv /usr/local/bin/uv
 
 WORKDIR /app
 
